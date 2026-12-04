@@ -1,0 +1,22 @@
+# Maven build files
+target/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup files
+src/main/webapp/index_backup.jsp
+
+# Environment and secret files
+.env
+.env.*
+*.pem
+*.key
